@@ -61,7 +61,7 @@ Add current affairs, culture, neighbouring countries, crop diseases, seed and bi
 
 ### General knowledge   /   Check your reasoning
 
-7. Sri Lanka. Compare its language policy with Belgium?s arrangements.
+7. Sri Lanka. Compare its language policy with Belgium's arrangements.
 8. Union List. Defence requires a national policy.
 9. Secondary sector. Growing the cane belongs to the primary sector.
 10. Civil Disobedience Movement in 1930.
