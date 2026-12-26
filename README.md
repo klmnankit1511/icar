@@ -4,6 +4,7 @@ English revision for Paper I in General Agriculture and General Knowledge.
 
 ## Start here
 
+- [Download Beyond NCERT — detailed edition (PDF)](https://raw.githubusercontent.com/klmnankit1511/icar/main/ICAR-Beyond-NCERT-Detailed.pdf) for 24 lessons, worked examples and 48 MCQs with explanations.
 - [Short notes and 60 MCQs](ICAR-Notes-and-MCQs.md) · [Download PDF](https://raw.githubusercontent.com/klmnankit1511/icar/main/ICAR-Notes-and-MCQs.pdf) covers 15 lessons. Read one page, cover the answer strip and try the four questions.
 - [40-minute revision](ICAR-40-Minutes.md) · [Download PDF](https://raw.githubusercontent.com/klmnankit1511/icar/main/ICAR-40-Minutes.pdf) includes a 12-question self-test.
 - [Seven-day plan](Start-here.md) · [Download PDF](https://raw.githubusercontent.com/klmnankit1511/icar/main/Start-here.pdf) points to selected chapters and report pages.
