@@ -4,9 +4,9 @@ English revision for Paper I in General Agriculture and General Knowledge.
 
 ## Start here
 
-- [Short notes and 60 MCQs](ICAR-Notes-and-MCQs.pdf) covers 15 lessons. Read one page, cover the answer strip and try the four questions.
-- [40-minute revision](ICAR-40-Minutes.pdf) includes a 12-question self-test.
-- [Seven-day plan](Start-here.pdf) points to selected chapters and report pages.
+- [Short notes and 60 MCQs](ICAR-Notes-and-MCQs.md) · [Download PDF](https://raw.githubusercontent.com/klmnankit1511/icar/main/ICAR-Notes-and-MCQs.pdf) covers 15 lessons. Read one page, cover the answer strip and try the four questions.
+- [40-minute revision](ICAR-40-Minutes.md) · [Download PDF](https://raw.githubusercontent.com/klmnankit1511/icar/main/ICAR-40-Minutes.pdf) includes a 12-question self-test.
+- [Seven-day plan](Start-here.md) · [Download PDF](https://raw.githubusercontent.com/klmnankit1511/icar/main/Start-here.pdf) points to selected chapters and report pages.
 
 These are independent study aids with original practice questions. Add current affairs and check the [official syllabus](https://asrb.gov.in/asset/pdf/netSyllabus/T3T4%20Syllabus.pdf) and [recruitment notification](https://icar.gov.in/sites/default/files/2026-11/Notification.pdf) for full coverage.
 
